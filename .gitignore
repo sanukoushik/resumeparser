@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+.pytest_cache/
+api.log
+api.err.log
+data/uploads/*
+data/resumes/*
+!data/uploads/.gitkeep
+!data/resumes/.gitkeep
+.streamlit/
